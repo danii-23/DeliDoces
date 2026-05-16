@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="cardapio.css">
+    <title>Deli Doces</title>
+</head>
+
+<header>
+    <div class="container">
+        <div class="logo">
+            <img src="img/logo elisa.jpeg" alt="logo Deli Doces">
+        </div>
+
+        <div class="menu-barra">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="cardapio.html">Cardápio</a></li>
+            <li><a href="#products">Doces</a></li>
+            <li><a href="#contact">Encomendas</a></li>
+            <li><a href="#contact">Contato</a></li>
+        </div>
+    </div>
+</header>
+
+<body>
+
+    <h1>Nosso Cardápio</h1>
+
+    <section class="doces-carda">
+        <div class="p1">
+            <img src="img/foto cone.jpeg" alt="">
+            <h2>Cone de Kinder Bueno <span>R$ 15,00</span></h2>
+            <p>Uma casquinha crocante por fora recheado com creme de kinder, finalizando com um pedaço do biscoito por cima.</p>
+        </div>
+
+        <div class="p1">
+            <img src="img/coneR.jpeg" alt="">
+            <h2>Cone de Rafaello <span>R$ 15,00</span></h2>
+            <p>Uma casquinha crocante por fora recheado com creme de coco, finalizando com um pedaço do biscoito por cima.</p>
+        </div>
+
+                <div class="p1">
+            <img src="img/coneM.jpeg" alt="">
+            <h2>Cone de Maracujá <span>R$ 10,00</span></h2>
+            <p>Uma casquinha crocante por fora recheado com creme de Maracujá, finalizando com uma casquinha de chocolate por cima.</p>
+        </div>
+
+                <div class="p1">
+            <img src="img/coneO.jpeg" alt="">
+            <h2>Cone de Oreo <span>R$ 10,00</span></h2>
+            <p>Uma casquinha crocante por fora recheado com creme de oreo, finalizando com um pedaço do biscoito por cima.</p>
+        </div>
+
+                <div class="p1">
+            <img src="img/coneP.jpeg" alt="">
+            <h2>Cone de Prestígio <span>R$ 10,00</span></h2>
+            <p>Uma casquinha crocante por fora recheado com creme de coco, finalizando com uma casquinha de chocolate com coco.</p>
+        </div>
+
+                <div class="p1">
+            <img src="img/foto brigadeiros.jpeg" alt="">
+            <h2>Brigadeiros <span>Consultar valor</span></h2>
+            <p>Brigadeiros de diferentes sabores</p>
+        </div>
+
+                <div class="p1">
+            <img src="img/ChatGPT Image 15 de mai. de 2026, 23_26_46.png" alt="">
+            <h2>Brownie<span>Consultar valor</span></h2>
+            <p>Brownie com casquinha crocante por fora e macio por dentro.</p>
+        </div>
+    </section>
+
+<section id="contact">
+  <div class="contact-box">
+    <h2>Faça sua encomenda ✨</h2>
+    <p>Entre em contato e deixe seu momento ainda mais doce.</p>
+
+<form id="pedidoForm">
+
+    <input type="text" id="nome" placeholder="Seu nome" required>
+
+    <textarea id="pedido" rows="5" placeholder="Faça seu pedido!" required></textarea>
+
+    <button class="white-btn" type="submit">
+        Enviar Pedido
+    </button>
+
+</form>
+  </div>
+</section>
+
+  <footer>
+    © 2026 Deli Doces • Todos os direitos reservados.
+  </footer>
+    
+<script>
+
+const form = document.getElementById("pedidoForm");
+
+form.addEventListener("submit", function(event){
+
+    event.preventDefault();
+
+    const nome = document.getElementById("nome").value;
+
+    const pedido = document.getElementById("pedido").value;
+
+    const mensagem =
+`${nome} - 
+
+${pedido}`;
+
+    const numero = "5511974133574";
+
+    const url = `https://wa.me/${numero}?text=${encodeURIComponent(mensagem)}`;
+
+    window.open(url, "_blank");
+
+});
+
+</script>
+
+</body>
+</html>

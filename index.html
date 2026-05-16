@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" >
+    <link rel="stylesheet" href="style.css">
+    <title>Deli Doces</title>
+</head>
+
+<header>
+    <div class="container">
+        <div class="logo">
+            <img src="img/logo elisa.jpeg" alt="logo Deli Doces">
+        </div>
+
+        <div class="menu-barra">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="cardapio.html">Cardápio</a></li>
+            <li><a href="#products">Doces</a></li>
+            <li><a href="#contact">Encomendas</a></li>
+            <li><a href="#contact">Contato</a></li>
+        </div>
+    </div>
+</header>
+
+<body>
+    
+<h1>Deli Doces</h1>
+<p>Cones, Brownies e brigadeiros feito com feitos com carinho para transformar qualquer momento em algo inesquecível.</p>
+
+<div class="btns">
+    <a href="#contact"><button class="pink-btn">Fazer Pedido</button></a>
+    <a href="cardapio.html"><button class="white-btn"> Ver Cardápio</button></a>
+</div>
+
+<div class="hero-cards">
+<div class="card">
+    <h3>🍫 Brownies</h3>
+    <p>Casquinha crocante por fora e extremamente macio por dentro.</p>
+</div>
+
+<div class="card">
+    <h3>🍓Cones Doces</h3>
+    <p>Cones com recheios cremosos e decoração sofisticada para impressionar.</p>
+</div>
+
+<div class="card">
+    <h3>🤎 Brigadeiros</h3>
+    <p>Perfeitos para aniversários, festas e presentes especiais.</p>
+</div>
+</div>
+
+<section id="products">
+    <h2 class="section-title">Nossos Doces</h2>
+    <p class="section-sub">Criados artesanalmente para conquistar no primeiro pedaço.</p>
+
+    <div class="product-grid">
+
+  <div class="product-box">
+    <div class="picture-exemplar">
+      <img src="img/ChatGPT Image 15 de mai. de 2026, 23_26_46.png" alt="Brownie">
+    </div>
+
+    <h3>Brownie</h3>
+    <p>Chocolate intenso, textura perfeita e cobertura especial.</p>
+  </div>
+
+  <div class="product-box">
+    <div class="picture-exemplar">
+      <img src="img/foto cone.jpeg" alt="Cone recheado">
+    </div>
+
+    <h3>Cone Recheado</h3>
+    <p>Combinações incríveis de brigadeiro, morango e creme.</p>
+  </div>
+
+  <div class="product-box">
+    <div class="picture-exemplar">
+      <img src="img/foto brigadeiros.jpeg" alt="Brigadeiros">
+    </div>
+
+    <h3>Brigadeiros</h3>
+    <p>Docinhos refinados para eventos e festas especiais.</p>
+  </div>
+
+</div>
+  </section>
+
+  <section class="about">
+    <div class="about-image">
+      <h2>+5k de pedidos entregues!</h2>
+    </div>
+
+    <div class="about-text">
+      <h2>Uma experiência doce e sofisticada</h2>
+      <p>
+        A Deli Doces nasceu para unir sabor, beleza e delicadeza em cada detalhe. Nossos doces são preparados artesanalmente usando ingredientes selecionados.
+      </p>
+
+      <p>
+        O objetivo é criar uma experiência premium, moderna e inesquecível para nossos clientes.
+      </p>
+
+      <a href="cardapio.html"><button class="pink-btn">Conhecer Mais</button></a>
+    </div>
+  </section>
+
+  <section class="testimonials">
+    <h2 class="section-title">Avaliações</h2>
+
+    <div class="testimonial-grid">
+      <div class="testimonial">
+        <p>“O brownie mais gostoso que já provei. Simplesmente perfeito!”</p>
+      </div>
+
+      <div class="testimonial">
+        <p>“Os cones ficaram lindos na minha festa e todo mundo elogiou.”</p>
+      </div>
+
+      <div class="testimonial">
+        <p>“Brigadeiros sofisticados, delicados e extremamente saborosos.”</p>
+      </div>
+    </div>
+  </section>
+
+<section id="contact">
+  <div class="contact-box">
+    <h2>Faça sua encomenda ✨</h2>
+    <p>Entre em contato e deixe seu momento ainda mais doce.</p>
+
+<form id="pedidoForm">
+
+    <input type="text" id="nome" placeholder="Seu nome" required>
+
+    <textarea id="pedido" rows="5" placeholder="Faça seu pedido!" required></textarea>
+
+    <button class="white-btn" type="submit">
+        Enviar Pedido
+    </button>
+
+</form>
+  </div>
+</section>
+
+  <footer>
+    © 2026 Deli Doces • Todos os direitos reservados.
+  </footer>
+    
+<script>
+
+const form = document.getElementById("pedidoForm");
+
+form.addEventListener("submit", function(event){
+
+    event.preventDefault();
+
+    const nome = document.getElementById("nome").value;
+
+    const pedido = document.getElementById("pedido").value;
+
+    const mensagem =
+`${nome} - 
+
+${pedido}`;
+
+    const numero = "5511911831777";
+
+    const url = `https://wa.me/${numero}?text=${encodeURIComponent(mensagem)}`;
+
+    window.open(url, "_blank");
+
+});
+
+</script>
+ 
+
+</body>
+</html>
